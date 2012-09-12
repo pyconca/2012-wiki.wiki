@@ -1,1 +1,0 @@
-Welcome to the pyconca2012 wiki!
