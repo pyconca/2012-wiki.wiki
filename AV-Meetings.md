@@ -7,3 +7,4 @@
 * power requirements
 * room layout
 * AV accessibility
+* Opening slide design
