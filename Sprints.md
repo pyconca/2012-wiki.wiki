@@ -6,7 +6,9 @@ Enter your sprint here:
 - include sprint goals
 - encourage people to add their names to your sprint
 
-1. Pyramid Sprint
+# Projects
 
-2. SQLAlchemy Sprint
+## Pyramid
+
+## SQLAlchemy
 
