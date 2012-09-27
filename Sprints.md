@@ -9,6 +9,10 @@ Enter your sprint here:
 # Projects
 
 ## Pyramid
+* [Pylons Project](http://pylonsproject.org)
+* [Blaise Laflamme](mailto:blaise@laflamme.org)
+* Add your name if interested to sprint on Pyramid
+* More info to come
 
 ## SQLAlchemy
 
