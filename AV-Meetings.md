@@ -4,8 +4,8 @@
   * this is still open, is there any action we should take this week on it?
   * number is bounded by people requirements (which is bounded by how the rooms are laid out, e.g. tables vs. no tables) and power capability (which AV peeps will know more on)
 * \#Num: #18 Talk submission form
-  * this is designed so maybe close this issue out?
-  * I made a fork to add an element for release permissions, I can open a new issue for that
+  * talks are due today. this issue can be closed.
+* Talk Edit form -- bother to change?
 * \#Num: #20 Contact confirmed speakers w.r.t. AV requirements
   * when should we plan to do this?
 * AV accessibility
