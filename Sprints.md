@@ -12,6 +12,7 @@ Enter your sprint here:
 * [Pylons Project](http://pylonsproject.org)
 * [Blaise Laflamme](mailto:blaise@laflamme.org)
 * [Tres Seaver](mailto:tseaver@palladion.com)
+* [Mathieu Leduc-Hamel](mailto:mathieu@montrealpython.org)
 * Add your name if interested to sprint on Pyramid
 * More info to come
 
