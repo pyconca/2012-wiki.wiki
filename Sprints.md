@@ -11,7 +11,7 @@ Enter your sprint here:
 ## Pyramid
 * [Pylons Project](http://pylonsproject.org)
 * [Blaise Laflamme](mailto:blaise@laflamme.org)
-* [Tres Seaver](mailto:tseaver@palladion.com>
+* [Tres Seaver](mailto:tseaver@palladion.com)
 * Add your name if interested to sprint on Pyramid
 * More info to come
 
