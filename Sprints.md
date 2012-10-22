@@ -26,3 +26,4 @@ Enter your sprint here:
 * Interested in sprinting, but not sure about a project? Add your name:
 * Jane Doe(mailto:diana.joan.clarke@gmail.com)
 * More info to come
+* [Bartek Ciszkowski](mailto:bart.ciszk@gmail.com)
