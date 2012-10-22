@@ -33,4 +33,5 @@ Enter your sprint here:
 * [Brandon Rhodes](mailto:brandon@rhodesmill.org)
 * [Bartek Ciszkowski](mailto:bart.ciszk@gmail.com)
 * [Trevor Bekolay](mailto:tbekolay@gmail.com)
+* [David Warde-Farley](http://dwf.name/)
 * More info to come
