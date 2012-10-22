@@ -32,4 +32,5 @@ Enter your sprint here:
 * Interested in sprinting, but not sure about a project? Add your name:
 * [Brandon Rhodes](mailto:brandon@rhodesmill.org)
 * [Bartek Ciszkowski](mailto:bart.ciszk@gmail.com)
+* [Trevor Bekolay](mailto:tbekolay@gmail.com)
 * More info to come
