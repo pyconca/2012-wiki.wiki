@@ -10,10 +10,10 @@ Enter your sprint here:
 
 ## Pyramid
 * [Pylons Project](http://pylonsproject.org)
-* [Blaise Laflamme](mailto:blaise@laflamme.org)
-* [Tres Seaver](mailto:tseaver@palladion.com)
-* [Mathieu Leduc-Hamel](mailto:mathieu@montrealpython.org)
-* Add your name if interested in sprinting on Pyramid
+* Interested in sprinting on Pyramid? Add your name:
+** [Blaise Laflamme](mailto:blaise@laflamme.org)
+** [Tres Seaver](mailto:tseaver@palladion.com)
+** [Mathieu Leduc-Hamel](mailto:mathieu@montrealpython.org)
 * More info to come
 
 ## SQLAlchemy
