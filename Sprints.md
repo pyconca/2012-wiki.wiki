@@ -25,5 +25,6 @@ Enter your sprint here:
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
 * Jane Doe(mailto:diana.joan.clarke@gmail.com)
+* Brandon Rhodes (mailto:brandon@rhodesmill.org)
 * More info to come
 * [Bartek Ciszkowski](mailto:bart.ciszk@gmail.com)
