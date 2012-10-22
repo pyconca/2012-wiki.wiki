@@ -13,8 +13,16 @@ Enter your sprint here:
 * [Blaise Laflamme](mailto:blaise@laflamme.org)
 * [Tres Seaver](mailto:tseaver@palladion.com)
 * [Mathieu Leduc-Hamel](mailto:mathieu@montrealpython.org)
-* Add your name if interested to sprint on Pyramid
+* Add your name if interested in sprinting on Pyramid
 * More info to come
 
 ## SQLAlchemy
+* [SQLAlchemy](http://www.sqlalchemy.org/)
+* [Diana Clarke](mailto:diana.joan.clarke@gmail.com)
+* Add your name if interested in sprinting on SQLAlchemy
+* More info to come
 
+## Not Sure Yet (but I want to sprint)
+* Jane Doe
+* Add your name if interested in sprinting
+* More info to come
