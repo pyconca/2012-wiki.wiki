@@ -22,6 +22,12 @@ Enter your sprint here:
 * [Diana Clarke](mailto:diana.joan.clarke@gmail.com)
 * More info to come
 
+## Software Carpentry
+* [Software Carpentry](http://software-carpentry.org)
+* Contact: [Greg Wilson](mailto:gvwilson@software-carpentry.org)
+* Goals: come up with lots of [worked examples](http://en.wikipedia.org/wiki/Worked-example_effect) to help novices learn Python (possibly, but not necessarily, using the [IPython Notebook](http://ipython.org/ipython-doc/dev/interactive/htmlnotebook.html))
+* Suited for: Python skills at any level, but an interest in teaching is a must.
+
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
 * [Brandon Rhodes](mailto:brandon@rhodesmill.org)
