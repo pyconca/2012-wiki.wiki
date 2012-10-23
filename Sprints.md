@@ -39,4 +39,5 @@ Enter your sprint here:
 * [Sheila Miguez](mailto:shekay@pobox.com)
 * [Kenneth Reitz](mailto:me@kennethreitz.com)
 * [Greg Ward](mailto:greg@gerg.ca)
+* [Kay Zhu](http://kayzhu.com)
 * More info to come
