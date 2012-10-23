@@ -35,4 +35,5 @@ Enter your sprint here:
 * [Trevor Bekolay](mailto:tbekolay@gmail.com)
 * [David Warde-Farley](http://dwf.name/)
 * [Sheila Miguez](mailto:shekay@pobox.com)
+* [Kenneth Reitz](mailto:me@kennethreitz.com)
 * More info to come
