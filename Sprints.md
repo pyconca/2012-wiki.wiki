@@ -38,4 +38,5 @@ Enter your sprint here:
 * [David Warde-Farley](http://dwf.name/)
 * [Sheila Miguez](mailto:shekay@pobox.com)
 * [Kenneth Reitz](mailto:me@kennethreitz.com)
+* [Greg Ward](mailto:greg@gerg.ca)
 * More info to come
