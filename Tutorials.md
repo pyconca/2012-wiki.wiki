@@ -9,12 +9,10 @@ We will also be using this list to send out any tutorial requirements (things th
 ### by Anthony Scopatz
 
 (90 minute tutorial)
-
 Saturday, November 10th 2012 at 10:25 am
+[http://pycon.ca/schedule](http://pycon.ca/schedule) 
 
 > HDF5 is a hierarchical, binary database format that has become a *de facto* standard for scientific computing. While the specification may be used in a relatively simple way (persistence of static arrays) it also supports several high-level features that prove invaluable. These include chunking, ragged data, extensible data, parallel I/O, compression, complex selection, and in-core calculations.
-
-[http://pycon.ca/schedule](http://pycon.ca/schedule) 
 
 ### Add your name here:
 
@@ -51,9 +49,7 @@ Saturday, November 10th 2012 at 10:25 am
 ### by David Warde-Farley
 
 (3 hour tutorial)
-
 Saturday, November 10th 2012 at 1:05 pm
-
 [http://pycon.ca/schedule](http://pycon.ca/schedule) 
 
 > Intended audience: beginning to intermediate Python programmers, anyone who has
@@ -105,10 +101,10 @@ larger Python-based applications.
 ### by Greg Ward
 
 (2 hour tutorial)
-
 Sunday, November 11th 2012 at 12:55 pm
-
 [http://pycon.ca/schedule](http://pycon.ca/schedule)
+
+> Find and fix your performance bottlenecks. Where should you spend your time so your users don't have to spend theirs waiting for your code? Topics covered: algorithmic complexity ("big O" notation); using the right algorithm for the job; profiling to find the hot spots; micro-optimization tricks; caching vs. computing; storage hierarchies; and when/how you should turn to C.
 
 ### Add your name here:
 
