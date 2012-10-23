@@ -1,5 +1,5 @@
-### Sign Up For Tutorials
 ### PyCon Canada - November 10th & 11th 2012
+### Sign Up For Tutorials
 
 The tutorials at PyCon Canada have a very limited capacity. If you're interested in attending one of the PyCon Canada tutorials, **please sign-up in advance below**. Note that you must already have a ticket to [PyCon Canada 2012](http://pycon.ca/) to attend.
 
