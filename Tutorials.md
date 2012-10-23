@@ -14,6 +14,36 @@ Saturday, November 10th 2012 at 10:25 am
 
 [http://pycon.ca/schedule](http://pycon.ca/schedule) 
 
+### Add your name here:
+
+1. Anthony Scopatz (Instructor)
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+
 ## Introduction to Numerical and Scientific Computing with Python
 
 ### by David Warde-Farley
@@ -23,6 +53,36 @@ Saturday, November 10th 2012 at 10:25 am
 Saturday, November 10th 2012 at 1:05 pm
 
 [http://pycon.ca/schedule](http://pycon.ca/schedule) 
+
+### Add your name here:
+
+1. David Warde-Farley (Instructor)
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
 
 ## Fast, Faster, Fastest: Getting the Best Performance From Python
 
@@ -34,4 +94,32 @@ Sunday, November 11th 2012 at 12:55 pm
 
 [http://pycon.ca/schedule](http://pycon.ca/schedule)
 
------------------------
+### Add your name here:
+
+1. Greg Ward (Instructor)
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
