@@ -40,8 +40,6 @@ We will also be using this list to send out any tutorial requirements (things th
 1. 
 1. 
 1. 
-1. 
-1. 
 
 ## Introduction to Numerical and Scientific Computing with Python
 
@@ -91,8 +89,6 @@ larger Python-based applications.
 1. 
 1. 
 1. 
-1. 
-1. 
 
 ## Fast, Faster, Fastest: Getting the Best Performance From Python
 
@@ -106,8 +102,6 @@ larger Python-based applications.
 ### Add your name here:
 
 1. Greg Ward (Instructor)
-1. 
-1. 
 1. 
 1. 
 1. 
