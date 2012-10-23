@@ -1,14 +1,10 @@
------------------------
-
 ## Sign Up For Tutorials
 
 The tutorials at PyCon Canada have a very limited capacity. Please sign-up in advance below, if you're interested in attending one of the PyCon Canada tutorials. 
 
 We will also be using this list to send out any tutorial requirements (things that you should have installed on your laptop before arriving at the tutorial).
 
------------------------
-
-# HDF5 is for Lovers
+## HDF5 is for Lovers
 
 ### by Anthony Scopatz
 
@@ -18,9 +14,7 @@ Saturday, November 10th 2012 at 10:25 am
 
 [http://pycon.ca/schedule](http://pycon.ca/schedule) 
 
------------------------
-
-# Introduction to Numerical and Scientific Computing with Python
+## Introduction to Numerical and Scientific Computing with Python
 
 ### by David Warde-Farley
 
@@ -30,9 +24,7 @@ Saturday, November 10th 2012 at 1:05 pm
 
 [http://pycon.ca/schedule](http://pycon.ca/schedule) 
 
------------------------
-
-# Fast, Faster, Fastest: Getting the Best Performance From Python
+## Fast, Faster, Fastest: Getting the Best Performance From Python
 
 ### by Greg Ward
 
