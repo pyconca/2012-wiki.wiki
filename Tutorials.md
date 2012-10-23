@@ -17,12 +17,12 @@ Saturday, November 10th 2012 at 10:25 am
 ### Add your name here:
 
 1. Anthony Scopatz (Instructor)
-1.
-1.
-1.
-1.
-1.
-1.
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
 1.
 1.
 1.
