@@ -1,3 +1,5 @@
+### PyCon Canada - November 12th & 12th 2012
+
 Enter your sprint here:
 
 - include links to your project
