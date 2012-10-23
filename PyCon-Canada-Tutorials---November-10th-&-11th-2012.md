@@ -1,4 +1,4 @@
-## Sign Up For Tutorials
+# Sign Up For Tutorials
 
 The tutorials at PyCon Canada have a very limited capacity. If you're interested in attending one of the PyCon Canada tutorials, **please sign-up in advance below**.
 
