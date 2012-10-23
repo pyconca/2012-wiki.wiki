@@ -103,7 +103,7 @@ larger Python-based applications.
 ### Add your name here:
 
 1. Greg Ward (Instructor)
-1. 
+1. Javier de la Rosa (@versae)
 1. 
 1. 
 1. 
