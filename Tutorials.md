@@ -6,9 +6,9 @@ We will also be using this list to send out any tutorial requirements (things th
 
 -----------------------
 
-HDF5 is for Lovers (T1)
+# HDF5 is for Lovers (T1)
 
-by Anthony Scopatz
+### by Anthony Scopatz
 
 (90 minute tutorial)
 
@@ -18,9 +18,9 @@ Saturday, November 10th 2012 at 10:25 am
 
 -----------------------
 
-Introduction to Numerical and Scientific Computing with Python (T2)
+# Introduction to Numerical and Scientific Computing with Python (T2)
 
-by David Warde-Farley
+### by David Warde-Farley
 
 (3 hour tutorial)
 
@@ -30,9 +30,9 @@ Saturday, November 10th 2012 at 1:05 pm
 
 -----------------------
 
-Fast, Faster, Fastest: Getting the Best Performance From Python (T4)
+# Fast, Faster, Fastest: Getting the Best Performance From Python (T4)
 
-by Greg Ward
+### by Greg Ward
 
 (2 hour tutorial)
 
