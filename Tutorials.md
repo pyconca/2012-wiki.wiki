@@ -4,4 +4,22 @@ Please sign-up in advance below, if you're interested in attending one of the Py
 
 We will also be using this list to send out any tutorial requirements (things that you should have installed on your laptop before arriving at the tutorial).
 
-Thanks!
+-----------------------
+HDF5 is for Lovers (T1)
+by Anthony Scopatz
+(90 minute tutorial)
+Saturday, November 10th 2012 at 10:25 am
+[http://pycon.ca/schedule](http://pycon.ca/schedule) 
+-----------------------
+Introduction to Numerical and Scientific Computing with Python (T2)
+by David Warde-Farley
+(3 hour tutorial)
+Saturday, November 10th 2012 at 1:05 pm
+[http://pycon.ca/schedule](http://pycon.ca/schedule) 
+-----------------------
+Fast, Faster, Fastest: Getting the Best Performance From Python (T4)
+by Greg Ward
+(2 hour tutorial)
+Sunday, November 11th 2012 at 12:55 pm
+[http://pycon.ca/schedule](http://pycon.ca/schedule)
+-----------------------
