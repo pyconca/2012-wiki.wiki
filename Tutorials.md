@@ -67,7 +67,7 @@ larger Python-based applications.
 
 1. David Warde-Farley (Instructor)
 1. Ashwin Panchapakesan
-1. 
+1. Andrey Paramonov
 1. 
 1. 
 1. 
