@@ -12,6 +12,8 @@ We will also be using this list to send out any tutorial requirements (things th
 
 Saturday, November 10th 2012 at 10:25 am
 
+> HDF5 is a hierarchical, binary database format that has become a *de facto* standard for scientific computing. While the specification may be used in a relatively simple way (persistence of static arrays) it also supports several high-level features that prove invaluable. These include chunking, ragged data, extensible data, parallel I/O, compression, complex selection, and in-core calculations.
+
 [http://pycon.ca/schedule](http://pycon.ca/schedule) 
 
 ### Add your name here:
