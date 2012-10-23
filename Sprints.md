@@ -1,4 +1,4 @@
-### PyCon Canada - November 12th & 12th 2012
+### PyCon Canada - November 12th & 13th 2012
 
 Enter your sprint here:
 
