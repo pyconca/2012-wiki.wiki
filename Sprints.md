@@ -34,4 +34,5 @@ Enter your sprint here:
 * [Bartek Ciszkowski](mailto:bart.ciszk@gmail.com)
 * [Trevor Bekolay](mailto:tbekolay@gmail.com)
 * [David Warde-Farley](http://dwf.name/)
+* [Sheila Miguez](mailto:shekay@pobox.com)
 * More info to come
