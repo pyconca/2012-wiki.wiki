@@ -56,6 +56,20 @@ Saturday, November 10th 2012 at 1:05 pm
 
 [http://pycon.ca/schedule](http://pycon.ca/schedule) 
 
+> Intended audience: beginning to intermediate Python programmers, anyone who has
+written Python applications that feels they might have need of number
+crunching facilities.
+
+> This tutorial will offer an introduction to numerical data processing and
+scientific computing using Python. The tutorial will revolve around NumPy,
+the fundamental package for scientific computing with Python, and introduce
+users to its use not only in implementing numerical algorithms but in
+interfacing with legacy systems and C libraries. We will touch on scientific
+visualization with matplotlib as well as other "general interest" packages
+such as SciPy and scikit-learn, and discuss and demonstrate strategies for
+writing high-performance numerical code that can be easily integrated into
+larger Python-based applications.
+
 ### Add your name here:
 
 1. David Warde-Farley (Instructor)
