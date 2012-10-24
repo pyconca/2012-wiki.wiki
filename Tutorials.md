@@ -17,7 +17,7 @@ We will also be using this list to send out any tutorial requirements (things th
 ### Add your name here:
 
 1. Anthony Scopatz (Instructor)
-1. 
+1. Yi Qing Sim
 1. 
 1. 
 1. 
@@ -72,7 +72,7 @@ larger Python-based applications.
 1. Vid Ayer
 1. Chris Cooper
 1. Jonathan Dobson
-1. 
+1. Yi Qing Sim
 1. 
 1. 
 1. 
