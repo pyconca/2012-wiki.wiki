@@ -19,7 +19,7 @@ We will also be using this list to send out any tutorial requirements (things th
 1. Anthony Scopatz (Instructor)
 1. Yi Qing Sim
 1. Stefan Wiechula
-1. 
+1. Nasser M. Abukhdeir
 1. 
 1. 
 1. 
@@ -74,8 +74,8 @@ larger Python-based applications.
 1. Jonathan Dobson
 1. Yi Qing Sim
 1. Mike Pettypiece
-1. 
-1. 
+1. Nasser M. Abukhdeir
+1. Annika Hillebrandt
 1. 
 1. 
 1. 
