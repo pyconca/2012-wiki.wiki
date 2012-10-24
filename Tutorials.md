@@ -69,7 +69,7 @@ larger Python-based applications.
 1. Ashwin Panchapakesan
 1. Andrey Paramonov
 1. Gerrat Rickert
-1. 
+1. Vid Ayer
 1. 
 1. 
 1. 
