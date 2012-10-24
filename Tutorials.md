@@ -107,7 +107,7 @@ larger Python-based applications.
 1. Cameron Davidson-Pilon
 1. Todd Whiteman
 1. Martine Vong
-1. 
+1. Julien Vong
 1. 
 1. 
 1. 
