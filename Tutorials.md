@@ -18,7 +18,7 @@ We will also be using this list to send out any tutorial requirements (things th
 
 1. Anthony Scopatz (Instructor)
 1. Yi Qing Sim
-1. 
+1. Stefan Wiechula
 1. 
 1. 
 1. 
@@ -113,7 +113,7 @@ larger Python-based applications.
 1. Yanshuai Cao
 1. Ashwin Panchapakesan
 1. Chris Boothe
-1. 
+1. Stefan Wiechula
 1. 
 1. 
 1. 
