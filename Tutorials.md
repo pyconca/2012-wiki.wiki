@@ -105,7 +105,7 @@ larger Python-based applications.
 1. Greg Ward (Instructor)
 1. Javier de la Rosa (@versae)
 1. Cameron Davidson-Pilon
-1. 
+1. Todd Whiteman
 1. 
 1. 
 1. 
