@@ -78,7 +78,7 @@ larger Python-based applications.
 1. Annika Hillebrandt
 1. Lance Blais
 1. Yanshuai Cao
-1. 
+1. David Kua
 1. 
 1. 
 1. 
