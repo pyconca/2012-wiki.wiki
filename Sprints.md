@@ -43,4 +43,5 @@ Enter your sprint here:
 * [Kay Zhu](http://kayzhu.com)
 * [Mike Fletcher](http://www.vrplumber.com) likely one of ColdShot, RunSnakeRun, PyOpenGL, Twitch, OpenGLContext,Simpleparse, etc
 * [David Kua](mailto:david@davidkua.com)
+* [Taavi Burns](http://taaviburns.ca)
 * More info to come
