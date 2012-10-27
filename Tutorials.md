@@ -116,7 +116,7 @@ larger Python-based applications.
 1. Stefan Wiechula
 1. Lance Blais
 1. Trevor Bekolay
-1. 
+1. Steve Singer
 1. 
 1. 
 1. 
