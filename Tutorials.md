@@ -21,7 +21,7 @@ We will also be using this list to send out any tutorial requirements (things th
 1. Stefan Wiechula
 1. Nasser M. Abukhdeir
 1. Christopher Ing
-1. 
+1. Greg Wilson
 1. 
 1. 
 1. 
