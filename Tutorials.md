@@ -22,7 +22,7 @@ We will also be using this list to send out any tutorial requirements (things th
 1. Nasser M. Abukhdeir
 1. Christopher Ing
 1. Greg Wilson
-1. 
+1. Fernando Perez
 1. 
 1. 
 1. 
@@ -78,7 +78,7 @@ larger Python-based applications.
 1. Chris Fournier
 1. Mehrdad Pazooki
 1. Jeremy Banks
-1. 
+1. Fernando Perez
 1. 
 1. 
 1. 
@@ -109,7 +109,7 @@ larger Python-based applications.
 1. Lance Blais
 1. Trevor Bekolay
 1. Steve Singer
-1. 
+1. Fernando Perez
 1. 
 1. 
 1. 
