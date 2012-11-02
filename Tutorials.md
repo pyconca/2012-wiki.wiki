@@ -110,7 +110,7 @@ larger Python-based applications.
 1. Trevor Bekolay
 1. Steve Singer
 1. Fernando Perez
-1. 
+1. Alan Boudreault
 1. 
 1. 
 1. 
