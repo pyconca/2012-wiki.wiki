@@ -32,6 +32,18 @@ Enter your sprint here:
 * [Michael DiBernardo](mailto:mikedebo@gmail.com)
 * [Sheila Miguez](mailto:shekay@pobox.com)
 
+## IPython
+* [IPython](http://ipython.org)
+* Contact: [Fernando Perez](mailto:fernando.perez@berkeley.edu)
+* Suited for: intermediate to advanced developers.  If you have JavaScript/web skills, we'd love to have you participate as the IPython Notebook has a lot of JS and we're a bit in short supply of that kind of skills in the team.
+
+IPython is a large and complex project, so there are multiple roads we could follow.  In the interest of being friendly to newcomers to the project, I'd likely focus on the [nbconvert](https://github.com/ipython/nbconvert) tools to convert notebooks to other formats.  That project is critically important, smaller and self-contained, so it's a good place to work for just a couple of days.
+
+But I'm open to showing other aspects of the project to interested contributors, of course.
+
+Please add your name below if you'd like to participate.
+
+
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
 * [Brandon Rhodes](mailto:brandon@rhodesmill.org)
