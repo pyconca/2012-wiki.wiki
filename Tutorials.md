@@ -79,7 +79,7 @@ larger Python-based applications.
 1. Mehrdad Pazooki
 1. Jeremy Banks
 1. Fernando Perez
-1. 
+1. Jason Cornell
 1. 
 1. 
 
@@ -111,7 +111,7 @@ larger Python-based applications.
 1. Steve Singer
 1. Fernando Perez
 1. Alan Boudreault
-1. 
+1. Jason Cornell
 1. 
 1. 
 1. 
