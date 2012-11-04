@@ -24,7 +24,7 @@ We will also be using this list to send out any tutorial requirements (things th
 1. Greg Wilson
 1. Fernando Perez
 1. Scott Rostrup
-1. 
+1. David Warde-Farley
 1. 
 1. 
 1. 
@@ -112,6 +112,6 @@ larger Python-based applications.
 1. Fernando Perez
 1. Alan Boudreault
 1. Jason Cornell
-1. 
+1. David Warde-Farley
 1. 
 1. 
