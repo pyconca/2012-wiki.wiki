@@ -113,5 +113,5 @@ larger Python-based applications.
 1. Alan Boudreault
 1. Jason Cornell
 1. David Warde-Farley
-1. 
+1. Evan Hicks
 1. 
