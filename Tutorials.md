@@ -38,6 +38,9 @@ We will also be using this list to send out any tutorial requirements (things th
 1. 
 1. 
 
+### Waitlist
+1.
+
 ## Introduction to Numerical and Scientific Computing with Python
 
 ### by David Warde-Farley (3 hour tutorial)
@@ -83,6 +86,9 @@ larger Python-based applications.
 1. 
 1. 
 
+### Waitlist
+1.
+
 ## Fast, Faster, Fastest: Getting the Best Performance From Python
 
 ### by Greg Ward (2 hour tutorial)
@@ -115,3 +121,6 @@ larger Python-based applications.
 1. David Warde-Farley
 1. Evan Hicks
 1. 
+
+### Waitlist
+1.
