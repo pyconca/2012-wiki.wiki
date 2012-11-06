@@ -84,7 +84,7 @@ larger Python-based applications.
 1. Fernando Perez
 1. Jason Cornell
 1. Simon Ditner
-1. 
+1. Ram Venkat
 
 ### Waitlist
 1.
