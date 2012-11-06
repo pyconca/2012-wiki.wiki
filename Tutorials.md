@@ -49,11 +49,11 @@ To aid in the installation process, there are several free distributions of Pyth
 1. 
 
 ### Waitlist
-1.
-2.
-3.
-4.
-5.
+1. 
+1. 
+1. 
+1. 
+1. 
 
 ## Introduction to Numerical and Scientific Computing with Python
 
@@ -111,11 +111,11 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Ram Venkat
 
 ### Waitlist
-1.
-2.
-3.
-4.
-5.
+1. 
+1. 
+1. 
+1. 
+1. 
 
 ## Fast, Faster, Fastest: Getting the Best Performance From Python
 
@@ -152,7 +152,7 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 
 ### Waitlist
 1. Anthony Scopatz
-2.
-3.
-4.
-5.
+1. 
+1. 
+1. 
+1. 
