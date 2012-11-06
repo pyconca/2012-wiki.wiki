@@ -120,7 +120,7 @@ larger Python-based applications.
 1. Jason Cornell
 1. David Warde-Farley
 1. Evan Hicks
-1. 
+1. Ram Venkat
 
 ### Waitlist
 1.
