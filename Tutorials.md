@@ -62,6 +62,16 @@ such as SciPy and scikit-learn, and discuss and demonstrate strategies for
 writing high-performance numerical code that can be easily integrated into
 larger Python-based applications.
 
+## Software requirements:
+
+Recent versions of [NumPy](http://numpy.scipy.org/), [Matplotlib](http://matplotlib.org/) will suffice for most of the tutorial. [Cython](http://www.cython.org/) will also be covered and will be useful for the later advanced portions (note that this requires a C compiler). [IPython](http://ipython.org/) and its optional dependencies pyzmq and libzmq are highly recommended.
+
+There are several free distributions of Python that include all or most of the packages covered in a one-click installer format. The most comprehensive of these is [Anaconda CE (Community Edition)](http://continuum.io/downloads.html) from Continuum Analytics: it includes all the packages touched on in this tutorial as well PyTables, required for Anthony Scopatz's HDF5 tutorial above. It is available for Windows, Mac and Linux.
+
+[EPD Free](http://www.enthought.com/products/epd_free.php), a free community edition of Enthought Python Distribution, contains everything in this tutorial except for Cython. High school and postsecondary students and staff are also eligible for a [free academic license](http://www.enthought.com/products/edudownload.php) for the full version of EPD courtesy of Enthought. Either option is also available for Windows, Mac or Linux.
+
+Windows users may also have some luck with [Python(x, y)](http://code.google.com/p/pythonxy/), though the instructor has no experience with this distribution.
+
 ### Add your name here:
 
 1. David Warde-Farley (Instructor)
