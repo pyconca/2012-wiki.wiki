@@ -14,6 +14,16 @@ We will also be using this list to send out any tutorial requirements (things th
 
 > HDF5 is a hierarchical, binary database format that has become a *de facto* standard for scientific computing. While the specification may be used in a relatively simple way (persistence of static arrays) it also supports several high-level features that prove invaluable. These include chunking, ragged data, extensible data, parallel I/O, compression, complex selection, and in-core calculations.
 
+> This tutorial will discuss tools, strategies, and hacks for really squeezing every ounce of performance out of HDF5 in new or existing projects. It will also go over fundamental limitations in the specification and provide creative and subtle strategies for getting around them. Overall, this tutorial will show how HDF5 plays nicely with all parts of an application making the code and data both faster and smaller. With such powerful features at the developer's disposal, what is not to love?!
+
+> This tutorial is targeted at a more advanced audience which has a prior knowledge of Python and NumPy. Knowledge of C or C++ and basic HDF5 is recommended but not required. This tutorial should be taken in conjunction with David Warde-Farley's Introduction to Numerical and Scientific Computing with Python tutorial below.
+
+### Software requirements:
+
+Recent versions of [PyTables](http://pytables.github.com/) and its dependencies [HDF5](http://www.hdfgroup.org/), [NumPy](http://numpy.scipy.org/), and [numexpr](http://code.google.com/p/numexpr/) are required for this tutorial. [Matplotlib](http://matplotlib.org/) and [IPython](http://ipython.org/) are also highly recommended.  For browsing HDF5 files, either ViTables (http://vitables.org/) or HDFView (http://www.hdfgroup.org/hdf-java-html/hdfview/) are quite useful.
+
+To aid in the installation process, there are several free distributions of Python that include all or most of the packages covered in a one-click installer format. [Anaconda CE (Community Edition)](http://continuum.io/downloads.html) from Continuum Analytics is a good choice as  PyTables (and its dependencies) out of the box.  [EPD Free](http://www.enthought.com/products/epd_free.php) contains NumPy, IPython and Matplotlib, but the other packages will need to be installed by the user. [The full EPD](http://www.enthought.com/products/edudownload.php)  is also available for free for academics and contains everything needed for this tutorial.  Windows users may also have some luck with [Python(x, y)](http://code.google.com/p/pythonxy/), though the instructor has no experience with this distribution.
+
 ### Add your name here:
 
 1. Anthony Scopatz (Instructor)
