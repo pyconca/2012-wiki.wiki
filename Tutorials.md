@@ -62,7 +62,7 @@ such as SciPy and scikit-learn, and discuss and demonstrate strategies for
 writing high-performance numerical code that can be easily integrated into
 larger Python-based applications.
 
-## Software requirements:
+### Software requirements:
 
 Recent versions of [NumPy](http://numpy.scipy.org/), [Matplotlib](http://matplotlib.org/) will suffice for most of the tutorial. [Cython](http://www.cython.org/) will also be covered and will be useful for the later advanced portions (note that this requires a C compiler). [IPython](http://ipython.org/) and its optional dependencies pyzmq and libzmq are highly recommended.
 
