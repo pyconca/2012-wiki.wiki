@@ -16,6 +16,7 @@ Enter your sprint here:
 * [Blaise Laflamme](mailto:blaise@laflamme.org)
 * [Tres Seaver](mailto:tseaver@palladion.com)
 * [Mathieu Leduc-Hamel](mailto:mathieu@montrealpython.org)
+* [Ivan Djokic](mailto:jovani.ivan@gmail.com)
 * More info to come
 
 ## SQLAlchemy
