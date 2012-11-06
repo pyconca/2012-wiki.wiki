@@ -25,7 +25,7 @@ We will also be using this list to send out any tutorial requirements (things th
 1. Fernando Perez
 1. Scott Rostrup
 1. David Warde-Farley
-1. 
+1. Ram Venkat
 1. 
 1. 
 1. 
