@@ -133,4 +133,4 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Ram Venkat
 
 ### Waitlist
-1.
+1. Anthony Scopatz
