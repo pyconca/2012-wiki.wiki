@@ -124,6 +124,12 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 
 > Find and fix your performance bottlenecks. Where should you spend your time so your users don't have to spend theirs waiting for your code? Topics covered: algorithmic complexity ("big O" notation); using the right algorithm for the job; profiling to find the hot spots; micro-optimization tricks; caching vs. computing; storage hierarchies; and when/how you should turn to C.
 
+### Software requirements:
+
+* Python interpreter (2.7 or 3.2; bonus points if you have both)
+* text editor
+* Cython (optional)
+
 ### Add your name here:
 
 1. Greg Ward (Instructor)
