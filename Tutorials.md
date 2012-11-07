@@ -27,7 +27,6 @@ To aid in the installation process, there are several free distributions of Pyth
 ### Add your name here:
 
 1. Anthony Scopatz (Instructor)
-1. Yi Qing Sim
 1. Stefan Wiechula
 1. Nasser M. Abukhdeir
 1. Christopher Ing
@@ -36,6 +35,7 @@ To aid in the installation process, there are several free distributions of Pyth
 1. Scott Rostrup
 1. David Warde-Farley
 1. Ram Venkat
+1.
 1. 
 1. 
 1. 
@@ -95,7 +95,6 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Vid Ayer
 1. Chris Cooper
 1. Jonathan Dobson
-1. Yi Qing Sim
 1. Mike Pettypiece
 1. Nasser M. Abukhdeir
 1. Annika Hillebrandt
@@ -109,6 +108,7 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Jason Cornell
 1. Simon Ditner
 1. Ram Venkat
+1.
 
 ### Waitlist
 1. 
