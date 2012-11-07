@@ -35,7 +35,6 @@ To aid in the installation process, there are several free distributions of Pyth
 1. Scott Rostrup
 1. David Warde-Farley
 1. Ram Venkat
-1.
 1. 
 1. 
 1. 
@@ -108,7 +107,6 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Jason Cornell
 1. Simon Ditner
 1. Ram Venkat
-1.
 
 ### Waitlist
 1. 
