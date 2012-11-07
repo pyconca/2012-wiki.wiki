@@ -110,7 +110,7 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 
 ### Waitlist
 1. Edwin Frondozo
-1. 
+1. Olivier Yiptong
 1. 
 1. 
 1. 
