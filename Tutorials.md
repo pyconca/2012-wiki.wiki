@@ -157,6 +157,6 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 ### Waitlist
 1. Anthony Scopatz
 1. Ramsey D'silva
-1. 
+1. Zach Aysan
 1. 
 1. 
