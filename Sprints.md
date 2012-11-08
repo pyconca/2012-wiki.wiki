@@ -45,13 +45,12 @@ IPython is a large and complex project, so there are multiple roads we could fol
 But I'm open to showing other aspects of the project to interested contributors, of course.
 
 Please add your name below if you'd like to participate.
-
+* [Trevor Bekolay](mailto:tbekolay@gmail.com)
 
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
 * [Brandon Rhodes](mailto:brandon@rhodesmill.org)
 * [Bartek Ciszkowski](mailto:bart.ciszk@gmail.com)
-* [Trevor Bekolay](mailto:tbekolay@gmail.com)
 * [David Warde-Farley](http://dwf.name/)
 * [Kenneth Reitz](mailto:me@kennethreitz.com)
 * [Greg Ward](mailto:greg@gerg.ca)
