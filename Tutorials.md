@@ -35,7 +35,7 @@ To aid in the installation process, there are several free distributions of Pyth
 1. Scott Rostrup
 1. David Warde-Farley
 1. Ram Venkat
-1. 
+1. Ramsey D'silva
 1. 
 1. 
 1. 
@@ -111,7 +111,7 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 ### Waitlist
 1. Edwin Frondozo
 1. Olivier Yiptong
-1. 
+1. Ramsey D'silva
 1. 
 1. 
 
@@ -156,7 +156,7 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 
 ### Waitlist
 1. Anthony Scopatz
-1. 
+1. Ramsey D'silva
 1. 
 1. 
 1. 
