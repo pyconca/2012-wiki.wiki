@@ -32,6 +32,7 @@ Enter your sprint here:
 * Suited for: Python skills at any level, but an interest in teaching is a must.
 * [Michael DiBernardo](mailto:mikedebo@gmail.com)
 * [Sheila Miguez](mailto:shekay@pobox.com)
+* [Mike Melo](mailto:mikemelomusician@gmail.com)
 
 ## IPython
 * [IPython](http://ipython.org)
