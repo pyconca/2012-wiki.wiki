@@ -34,6 +34,8 @@ Enter your sprint here:
 * [Michael DiBernardo](mailto:mikedebo@gmail.com)
 * [Sheila Miguez](mailto:shekay@pobox.com)
 * [Mike Melo](mailto:mikemelomusician@gmail.com)
+* [Ram Venkat](mailto:ram@dawnanalytics.com)
+
 
 ## IPython
 * [IPython](http://ipython.org)
