@@ -160,6 +160,7 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Zach Aysan
 1. Russell Warren
 1. Amrik Singh
-6. Matt Ruten
-7. Zhuyi Xue
+1. Matt Ruten
+1. Zhuyi Xue
 1. Terence Lo
+1. Ye Liu
