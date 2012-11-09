@@ -113,7 +113,7 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Olivier Yiptong
 1. Ramsey D'silva
 1. Mahmoud Hashim
-1. 
+1. Terence Lo
 
 ## Fast, Faster, Fastest: Getting the Best Performance From Python
 
