@@ -36,7 +36,7 @@ To aid in the installation process, there are several free distributions of Pyth
 1. David Warde-Farley
 1. Ram Venkat
 1. Ramsey D'silva
-1. 
+1. Zhuyi Xue
 1. 
 1. 
 1. 
