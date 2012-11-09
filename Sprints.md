@@ -51,9 +51,9 @@ Please add your name below if you'd like to participate.
 
 ## Tools (profilers, and more)
 
-* (RunSnakeRun)[http://www.vrplumber.com/programming/runsnakerun/]
-* (Coldshot)[https://launchpad.net/coldshot]
-* (SnakeViz)[http://jiffyclub.github.com/snakeviz/]
+* [RunSnakeRun](http://www.vrplumber.com/programming/runsnakerun/)
+* [Coldshot](https://launchpad.net/coldshot)
+* [SnakeViz](http://jiffyclub.github.com/snakeviz/)
 * Contact: [Mike Fletcher](mailto:mcfletch@vrplumber.com)
 
 Help build, port, extend and finish tools for use by other programmers.  Almost all of the profiling tools need compatability support for Python 3.  Coldshot needs more development to provide the cool new tools it promises. SnakeViz needs performance/robustness improvements in its Javascript/visualization code. If you want to work on a different type of tool, feel free to join in too.
