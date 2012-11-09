@@ -49,6 +49,17 @@ But I'm open to showing other aspects of the project to interested contributors,
 Please add your name below if you'd like to participate.
 * [Trevor Bekolay](mailto:tbekolay@gmail.com)
 
+## Tools (profilers, and more)
+
+* (RunSnakeRun)[http://www.vrplumber.com/programming/runsnakerun/]
+* (Coldshot)[https://launchpad.net/coldshot]
+* (SnakeViz)[http://jiffyclub.github.com/snakeviz/]
+* Contact: [Mike Fletcher](mailto:mcfletch@vrplumber.com)
+
+Help build, port, extend and finish tools for use by other programmers.  Almost all of the profiling tools need compatability support for Python 3.  Coldshot needs more development to provide the cool new tools it promises. SnakeViz needs performance/robustness improvements in its Javascript/visualization code. If you want to work on a different type of tool, feel free to join in too.
+
+Please add your name below if you'd like to participate.
+
 ## Not Sure Yet (but I want to sprint)
 * Interested in sprinting, but not sure about a project? Add your name:
 * [Brandon Rhodes](mailto:brandon@rhodesmill.org)
@@ -57,7 +68,6 @@ Please add your name below if you'd like to participate.
 * [Kenneth Reitz](mailto:me@kennethreitz.com)
 * [Greg Ward](mailto:greg@gerg.ca)
 * [Kay Zhu](http://kayzhu.com)
-* [Mike Fletcher](http://www.vrplumber.com) likely one of ColdShot, RunSnakeRun, PyOpenGL, Twitch, OpenGLContext,Simpleparse, etc
 * [David Kua](mailto:david@davidkua.com)
 * [Taavi Burns](http://taaviburns.ca)
 * More info to come
