@@ -38,7 +38,7 @@ To aid in the installation process, there are several free distributions of Pyth
 1. Ramsey D'silva
 1. Zhuyi Xue
 1. Eric Anderson
-1. 
+1. Edwin Frondozo
 1. 
 1. 
 1. 
