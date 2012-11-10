@@ -100,12 +100,12 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Yanshuai Cao
 1. David Kua
 1. Chris Fournier
-1. Mehrdad Pazooki
 1. Jeremy Banks
 1. Fernando Perez
 1. Jason Cornell
 1. Simon Ditner
 1. Ram Venkat
+1.
 
 ### Waitlist
 1. Edwin Frondozo
