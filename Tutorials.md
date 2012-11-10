@@ -97,7 +97,6 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Mike Pettypiece
 1. Nasser M. Abukhdeir
 1. Annika Hillebrandt
-1. Lance Blais
 1. Yanshuai Cao
 1. David Kua
 1. Chris Fournier
@@ -144,7 +143,6 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Ashwin Panchapakesan
 1. Chris Boothe
 1. Stefan Wiechula
-1. Lance Blais
 1. Trevor Bekolay
 1. Steve Singer
 1. Fernando Perez
