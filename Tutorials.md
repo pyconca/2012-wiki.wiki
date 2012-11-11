@@ -150,7 +150,6 @@ Windows users may also have some luck with [Python(x, y)](http://code.google.com
 1. Jason Cornell
 1. David Warde-Farley
 1. Evan Hicks
-1. Ram Venkat
 
 ### Waitlist
 1. Anthony Scopatz
