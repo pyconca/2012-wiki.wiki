@@ -29,7 +29,8 @@ Enter your sprint here:
 ## Software Carpentry
 * [Software Carpentry](http://software-carpentry.org)
 * Contact: [Greg Wilson](mailto:gvwilson@software-carpentry.org)
-* Goals: come up with lots of [worked examples](http://en.wikipedia.org/wiki/Worked-example_effect) to help novices learn Python (possibly, but not necessarily, using the [IPython Notebook](http://ipython.org/ipython-doc/dev/interactive/htmlnotebook.html))
+* Goals: come up with lots of [worked examples](http://en.wikipedia.org/wiki/Worked-example_effect) to help novices learn Python (possibly, but not necessarily, using the [IPython Notebook](http://ipython.org/ipython-doc/dev/interactive/htmlnotebook.html)).
+* Note: due to other commitments, Greg will not be on site for the sprint until 11:00 on Monday.
 * Suited for: Python skills at any level, but an interest in teaching is a must.
 * [Michael DiBernardo](mailto:mikedebo@gmail.com)
 * [Sheila Miguez](mailto:shekay@pobox.com)
