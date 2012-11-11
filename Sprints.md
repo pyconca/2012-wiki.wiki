@@ -18,7 +18,8 @@ Enter your sprint here:
 * [Mathieu Leduc-Hamel](mailto:mathieu@montrealpython.org)
 * [Ivan Djokic](mailto:jovani.ivan@gmail.com)
 * [Alan Boudreault](mailto:boudreault.alan@gmail.com)
-* More info to come
+* Sprint tasks:  https://github.com/Pylons/pyramid/wiki/Sprint-Ideas
+* Bugfixing:  https://github.com/organizations/Pylons/dashboard/issues/repos?direction=desc&sort=created&state=open
 
 ## SQLAlchemy
 * [SQLAlchemy](http://www.sqlalchemy.org/)
