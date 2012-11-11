@@ -71,4 +71,5 @@ Please add your name below if you'd like to participate.
 * [Kay Zhu](http://kayzhu.com)
 * [David Kua](mailto:david@davidkua.com)
 * [Taavi Burns](http://taaviburns.ca)
+* [Jonathan Villemaire-Krajden](mailto:odontomachus@gmail.com)
 * More info to come
