@@ -73,4 +73,5 @@ Please add your name below if you'd like to participate.
 * [David Kua](mailto:david@davidkua.com)
 * [Taavi Burns](http://taaviburns.ca)
 * [Jonathan Villemaire-Krajden](mailto:odontomachus@gmail.com)
+* [Ivan Djokic](mailto:jovani.ivan@gmail.com)
 * More info to come
