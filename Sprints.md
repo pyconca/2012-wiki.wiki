@@ -17,6 +17,7 @@ Enter your sprint here:
 * [Tres Seaver](mailto:tseaver@palladion.com)
 * [Mathieu Leduc-Hamel](mailto:mathieu@montrealpython.org)
 * [Alan Boudreault](mailto:boudreault.alan@gmail.com)
+* [Rob Jackiewicz](mailto:rob@jackiewicz.ca)
 * Sprint tasks:  https://github.com/Pylons/pyramid/wiki/Sprint-Ideas
 * Bugfixing:  https://github.com/organizations/Pylons/dashboard/issues/repos?direction=desc&sort=created&state=open
 
