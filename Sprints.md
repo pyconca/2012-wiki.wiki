@@ -74,4 +74,5 @@ Please add your name below if you'd like to participate.
 * [Taavi Burns](http://taaviburns.ca)
 * [Jonathan Villemaire-Krajden](mailto:odontomachus@gmail.com)
 * [Ivan Djokic](mailto:jovani.ivan@gmail.com)
+* [Chris Fournier](mailto:chris.m.fournier@gmail.com)
 * More info to come
